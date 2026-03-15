@@ -1,0 +1,39 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Proje verileri (yerel; data ve models genelde oluşturulur)
+data/
+models/
+
+# Vosk model (büyük, ayrı indirilir)
+vosk-model-*/
+
+# Görsel çıktılar (isteğe bağlı)
+*.png
+!el_hareketi_dogruluk.png
+!yuz_tanima_basarisi.png
+
+# Logs ve geçici
+*.log
+.DS_Store
+Thumbs.db
+
+# Ortam / gizli
+.env
+.env.local
+*.key
