@@ -43,6 +43,27 @@ Arayüzde avatar ve ikon göstermek için `images/` klasörü oluşturup şu dos
 
 Yoksa uygulama bu görseller olmadan da çalışır.
 
+## Sesli asistan (v2)
+
+Giriş doğrulandıktan sonra sağ paneldeki asistan hem sesli hem yazılı komut alır (`assistant.py`, `speech.py`):
+
+| Alan | Örnek komutlar |
+|------|----------------|
+| Saat / tarih | "saat kaç", "bugün günlerden ne" |
+| Hava durumu (anahtarsız, wttr.in) | "hava durumu", "yarın Ankara'da hava nasıl" |
+| Ses / parlaklık | "sesi kıs", "sesi yüzde 40 yap", "parlaklığı artır" |
+| Müzik | "Tarkan çal", "müziği durdur", "sonraki şarkı" |
+| Zamanlayıcı | "10 dakika sonra beni uyar", "yarım saat sonra çay demle hatırlat" |
+| Takvim | "yarın saat 15'te toplantı ekle", "bugün neler var", "son görevi sil" |
+| Notlar | "not al süt almayı unutma", "notlarımı oku" |
+| Hesap | "yirmi beş çarpı dört kaç eder" |
+| Uygulama / web | "hesap makinesini aç", "YouTube aç", "Google'da kedi videoları ara" |
+| Bilgi (Vikipedi) | "Atatürk kimdir" |
+| Sistem | "ekran görüntüsü al", "pil durumu", "bilgisayarı kilitle" |
+| Sohbet | "nasılsın", "bir şaka yap", "yazı tura" |
+
+Konuşma sesi `edge-tts` (tr-TR sinir ağı sesi, internet gerekir), tanıma Google STT ile yapılır. Gizli el hareketleri `gestures.json` dosyasındadır.
+
 ## Kullanım
 
 1. **Yüz verisi topla:** `python face_data_collection.py`

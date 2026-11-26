@@ -37,3 +37,6 @@ Thumbs.db
 .env
 .env.local
 *.key
+notes.json
+run_*.log
+face_cache.pkl
